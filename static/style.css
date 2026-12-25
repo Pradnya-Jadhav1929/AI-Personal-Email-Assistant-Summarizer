@@ -1,0 +1,146 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h2 {
+    text-align: left;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #a1bee4, #b27edf);
+    color: white;
+    min-height: 100vh;
+    padding: 25px;
+    display: flex;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 800px;
+    min-height: 300px;
+    height: auto;
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 25px auto;
+}
+
+/* Main Heading */
+.main-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    color: rgb(23, 0, 47);
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.2);
+}
+
+/* Headings */
+h2 {
+    margin-bottom: 10px;
+    color: #172554;
+}
+
+/* Forms */
+form {
+    margin-bottom: 25px;
+}
+
+/* Inputs and Textarea */
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #f0f0f0;
+    color: black;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+input:focus,
+textarea:focus {
+    border-color: #6366f1;
+    outline: none;
+    box-shadow: 0 0 5px rgba(99, 102, 241, 0.3);
+}
+
+/* Button */
+button {
+    background: linear-gradient(135deg, #2563EB, #9333EA);
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+
+}
+
+/* Button Hover */
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+/* Output Text */
+#answer,
+#summary {
+    margin: 10px 0;
+    padding: 12px;
+    width: 100%;
+    background: #f0f4ff;
+    border-left: 4px solid #6366f1;
+    border-radius: 6px;
+    min-height: 30px;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+/* Divider */
+hr {
+    margin: 30px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+
+    }
+
+    .container {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .main-heading {
+        font-size: 2rem;
+    }
+
+    button {
+        width: 80%;
+    }
+}
